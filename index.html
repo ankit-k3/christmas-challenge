@@ -1,6 +1,57 @@
 <!DOCTYPE html>
 <html>
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="styles.css">
+        <script src="script.js" defer></script>
+    </head>
+
     <body>
-        <h1>Christmas Challenge</h1>
+        <div id="shell">
+            <div id="central-island">
+                <h1>A Floppy Christmas Challenge</h1>
+
+                <form id="challenge-form" novalidate>
+                    <h3>~ Question 1 ~</h3>
+                    <div class="question-container">
+                        <label for="answer-1">Which classic dairy product was Muffin found delving into on one frosty December afternoon?</label>
+                        <input id="answer-1" type="text" required/>
+                    </div>
+
+                    <h3>~ Question 2 ~</h3>
+                    <div class="question-container">
+                        <label for="answer-2">How many countries have we visited together? (Only including destinations, not layovers)</label>
+                        <input id="answer-2" type="text" required/>
+                    </div>
+
+                    <h3>~ Question 3 ~</h3>
+                    <div class="question-container">
+                        <label for="answer-3">How many UK Prime Ministers have been in office since we met?</label>
+                        <input id="answer-3" type="text" required/>
+                    </div>
+
+                    <h3>~ Question 4 ~</h3>
+                    <div class="question-container">
+                        <label for="answer-4">How many tautological line bundles lie on the minimal resolution of the cyclic quotient surface singularity of (17, 2)?</label>
+                        <input id="answer-4" type="text" required/>
+                    </div>
+
+                    <h3>~ Question 5 ~</h3>
+                    <div class="question-container">
+                        <label for="answer-5">What is the last name of the esteemed author "Michael" of the book "Cognitive Neuroscience: The Biology of the Mind"?</label>
+                        <input id="answer-5" type="text" required/>
+                    </div>
+
+                    <h3>~ Bonus Question ~</h3>
+                    <div class="question-container">
+                        <label for="answer-bonus">Who wears the pants in the relationship?</label>
+                        <input id="answer-bonus" type="text" required/>
+                    </div>
+
+                    <p id="answer-feedback" role="status" aria-live="polite"></p>
+                    <button id="check-answers" type="submit">Check Answers</button>
+                </form>
+            </div>
+        </div>
     </body>
 </html>
