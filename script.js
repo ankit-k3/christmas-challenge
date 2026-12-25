@@ -13,7 +13,7 @@ function checkAnswers() {
         new Set(["352939353e", "71"].map(decodeAnswer)),
         new Set(["20233a22", "72"].map(decodeAnswer)),
         new Set(["323b20", "74"].map(decodeAnswer)),
-        new Set(["212d352a31372f2b2e"].map(decodeAnswer)),
+        new Set(["20253935", "73"].map(decodeAnswer)),
         new Set(["2722243924"].map(decodeAnswer))
     ];
 
